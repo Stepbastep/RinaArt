@@ -17,5 +17,81 @@
   <body>
     <div id="root"></div>
     <script type="module" src="/src/main.tsx"></script>
+    <!-- Cookie consent + Google Analytics: GA loads ONLY after explicit "Accept" -->
+    <style>
+      .ck-banner{position:fixed;left:0;right:0;bottom:0;z-index:9999;display:flex;justify-content:center;padding:16px;background:rgba(249,249,246,.97);border-top:1px solid #e5e5e0;font-family:'Manrope Variable',system-ui,sans-serif}
+      .ck-banner__inner{display:flex;flex-wrap:wrap;align-items:center;gap:12px 20px;max-width:880px;font-size:14px;line-height:1.5;color:#2b2b28}
+      .ck-banner__text{flex:1 1 320px;margin:0}
+      .ck-banner__actions{display:flex;gap:12px;align-items:center}
+      .ck-banner__accept{background:#232320;color:#f9f9f6;border:0;border-radius:2px;padding:10px 22px;font:inherit;cursor:pointer}
+      .ck-banner__decline{background:none;border:0;padding:10px 4px;font:inherit;color:#2b2b28;text-decoration:underline;cursor:pointer}
+    </style>
+    <script>
+    (function () {
+      var GA_ID = 'G-X5E7F4NCNW';
+      var KEY = 'rina-cookie-consent';
+      var TEXTS = {
+        en: { text: 'We use cookies to analyze site traffic via Google Analytics. You can accept or decline — the site works either way.', accept: 'Accept', decline: 'Decline' },
+        sk: { text: 'Používame cookies na analýzu návštevnosti cez Google Analytics. Môžete prijať alebo odmietnuť — stránka funguje v oboch prípadoch.', accept: 'Prijať', decline: 'Odmietnuť' },
+        ru: { text: 'Мы используем cookies для анализа посещаемости через Google Analytics. Вы можете принять или отклонить — сайт работает в обоих случаях.', accept: 'Принять', decline: 'Отклонить' }
+      };
+      function loadGA() {
+        if (window.__gaLoaded) return;
+        window.__gaLoaded = true;
+        window.dataLayer = window.dataLayer || [];
+        window.gtag = function () { window.dataLayer.push(arguments); };
+        window.gtag('js', new Date());
+        window.gtag('config', GA_ID);
+        var s = document.createElement('script');
+        s.async = true;
+        s.src = 'https://www.googletagmanager.com/gtag/js?id=' + GA_ID;
+        document.head.appendChild(s);
+      }
+      var consent = null;
+      try { consent = localStorage.getItem(KEY); } catch (e) {}
+      if (consent === 'granted') { loadGA(); return; }
+      if (consent === 'denied') { return; }
+      var banner = document.createElement('div');
+      banner.className = 'ck-banner';
+      banner.setAttribute('role', 'dialog');
+      banner.setAttribute('aria-live', 'polite');
+      var inner = document.createElement('div');
+      inner.className = 'ck-banner__inner';
+      var text = document.createElement('p');
+      text.className = 'ck-banner__text';
+      var actions = document.createElement('div');
+      actions.className = 'ck-banner__actions';
+      var accept = document.createElement('button');
+      accept.className = 'ck-banner__accept';
+      accept.type = 'button';
+      var decline = document.createElement('button');
+      decline.className = 'ck-banner__decline';
+      decline.type = 'button';
+      function render() {
+        var t = TEXTS[document.documentElement.lang] || TEXTS.en;
+        text.textContent = t.text;
+        accept.textContent = t.accept;
+        decline.textContent = t.decline;
+      }
+      accept.addEventListener('click', function () {
+        try { localStorage.setItem(KEY, 'granted'); } catch (e) {}
+        loadGA();
+        banner.remove();
+      });
+      decline.addEventListener('click', function () {
+        try { localStorage.setItem(KEY, 'denied'); } catch (e) {}
+        banner.remove();
+      });
+      actions.appendChild(accept);
+      actions.appendChild(decline);
+      inner.appendChild(text);
+      inner.appendChild(actions);
+      banner.appendChild(inner);
+      render();
+      /* delay so the opening intro finishes first */
+      setTimeout(function () { document.body.appendChild(banner); }, 2500);
+      new MutationObserver(render).observe(document.documentElement, { attributes: true, attributeFilter: ['lang'] });
+    })();
+    </script>
   </body>
 </html>
