@@ -22,9 +22,10 @@ export interface Artwork {
   surface?: LocalizedText
 }
 
-// Public RinaArtSK shop statistics, checked on 14 December 2026.
+// Public RinaArtSK shop statistics. Listings updated per audit of 21 December 2026 (256 active);
+// sales / rating / reviews as of 14 December 2026.
 export const etsyStats = {
-  listings: 259,
+  listings: 256,
   sales: 130,
   rating: 5,
   reviews: 53,
