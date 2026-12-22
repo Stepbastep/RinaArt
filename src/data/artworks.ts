@@ -2120,62 +2120,6 @@ export const artworks: Artwork[] = [
     "listingId": "4597979056"
   },
   {
-    "id": "work-1839050545",
-    "title": {
-      "en": "Fisherman at Rest",
-      "sk": "Rybár na odpočinku",
-      "ru": "Отдыхающий рыбак"
-    },
-    "image": "./artworks/catalog/1839050545.webp",
-    "largeImage": "./artworks/large/1839050545.webp",
-    "width": 870,
-    "height": 1100,
-    "collection": "people",
-    "listingId": "1839050545"
-  },
-  {
-    "id": "work-1886589514",
-    "title": {
-      "en": "Caribbean Woman with a Fruit Basket",
-      "sk": "Karibská žena s košíkom ovocia",
-      "ru": "Карибская женщина с корзиной фруктов"
-    },
-    "image": "./artworks/catalog/1886589514.webp",
-    "largeImage": "./artworks/large/1886589514.webp",
-    "width": 889,
-    "height": 1100,
-    "collection": "people",
-    "listingId": "1886589514"
-  },
-  {
-    "id": "work-1901772323",
-    "title": {
-      "en": "Girl with a Sunflower",
-      "sk": "Dievča so slnečnicou",
-      "ru": "Девушка с подсолнухом"
-    },
-    "image": "./artworks/catalog/1901772323.webp",
-    "largeImage": "./artworks/large/1901772323.webp",
-    "width": 837,
-    "height": 1100,
-    "collection": "people",
-    "listingId": "1901772323"
-  },
-  {
-    "id": "work-4350287064",
-    "title": {
-      "en": "Black Horse with a Blonde Mane",
-      "sk": "Čierny kôň s blond hrivou",
-      "ru": "Черная лошадь со светлой гривой"
-    },
-    "image": "./artworks/catalog/4350287064.webp",
-    "largeImage": "./artworks/large/4350287064.webp",
-    "width": 734,
-    "height": 1100,
-    "collection": "nature",
-    "listingId": "4350287064"
-  },
-  {
     "id": "work-4422599707",
     "title": {
       "en": "Lime Pie",
@@ -2722,20 +2666,6 @@ export const artworks: Artwork[] = [
     "listingId": "4597953201"
   },
   {
-    "id": "work-1737685376",
-    "title": {
-      "en": "Longhorn Bull",
-      "sk": "Býk longhorn",
-      "ru": "Бык породы лонгхорн"
-    },
-    "image": "./artworks/catalog/1737685376.webp",
-    "largeImage": "./artworks/large/1737685376.webp",
-    "width": 880,
-    "height": 1100,
-    "collection": "nature",
-    "listingId": "1737685376"
-  },
-  {
     "id": "work-1762265164",
     "title": {
       "en": "Wine and Cheese",
@@ -2748,20 +2678,6 @@ export const artworks: Artwork[] = [
     "height": 1100,
     "collection": "still-life",
     "listingId": "1762265164"
-  },
-  {
-    "id": "work-1776004771",
-    "title": {
-      "en": "Wine Glass with Grapevine",
-      "sk": "Pohár na víno s viničom",
-      "ru": "Бокал вина с виноградной лозой"
-    },
-    "image": "./artworks/catalog/1776004771.webp",
-    "largeImage": "./artworks/large/1776004771.webp",
-    "width": 887,
-    "height": 1100,
-    "collection": "still-life",
-    "listingId": "1776004771"
   },
   {
     "id": "work-1850729339",
@@ -2966,20 +2882,6 @@ export const artworks: Artwork[] = [
     "listingId": "4434145704"
   },
   {
-    "id": "work-4460371757",
-    "title": {
-      "en": "Pink Magnolia",
-      "sk": "Ružová magnólia",
-      "ru": "Розовая магнолия"
-    },
-    "image": "./artworks/catalog/4460371757.webp",
-    "largeImage": "./artworks/large/4460371757.webp",
-    "width": 843,
-    "height": 1100,
-    "collection": "still-life",
-    "listingId": "4460371757"
-  },
-  {
     "id": "work-4470825613",
     "title": {
       "en": "Scallop Shells",
@@ -2992,20 +2894,6 @@ export const artworks: Artwork[] = [
     "height": 1100,
     "collection": "still-life",
     "listingId": "4470825613"
-  },
-  {
-    "id": "work-4484487528",
-    "title": {
-      "en": "Girl among Sunflowers",
-      "sk": "Dievča medzi slnečnicami",
-      "ru": "Девушка среди подсолнухов"
-    },
-    "image": "./artworks/catalog/4484487528.webp",
-    "largeImage": "./artworks/large/4484487528.webp",
-    "width": 849,
-    "height": 1100,
-    "collection": "people",
-    "listingId": "4484487528"
   },
   {
     "id": "work-4485052927",
@@ -3034,62 +2922,6 @@ export const artworks: Artwork[] = [
     "height": 1100,
     "collection": "nature",
     "listingId": "4485068748"
-  },
-  {
-    "id": "work-4485075302",
-    "title": {
-      "en": "Rooster with a Blue Tail",
-      "sk": "Kohút s modrým chvostom",
-      "ru": "Петух с синим хвостом"
-    },
-    "image": "./artworks/catalog/4485075302.webp",
-    "largeImage": "./artworks/large/4485075302.webp",
-    "width": 919,
-    "height": 1100,
-    "collection": "nature",
-    "listingId": "4485075302"
-  },
-  {
-    "id": "work-4556973487",
-    "title": {
-      "en": "White Flowers in a Turquoise Pitcher",
-      "sk": "Biele kvety v tyrkysovom džbáne",
-      "ru": "Белые цветы в бирюзовом кувшине"
-    },
-    "image": "./artworks/catalog/4556973487.webp",
-    "largeImage": "./artworks/large/4556973487.webp",
-    "width": 800,
-    "height": 1100,
-    "collection": "still-life",
-    "listingId": "4556973487"
-  },
-  {
-    "id": "work-4558313919",
-    "title": {
-      "en": "Strawberries in a Ceramic Cup",
-      "sk": "Jahody v keramickom pohári",
-      "ru": "Клубника в керамической чашке"
-    },
-    "image": "./artworks/catalog/4558313919.webp",
-    "largeImage": "./artworks/large/4558313919.webp",
-    "width": 779,
-    "height": 1100,
-    "collection": "still-life",
-    "listingId": "4558313919"
-  },
-  {
-    "id": "work-4559603900",
-    "title": {
-      "en": "Lilac Bouquet in a Glass Vase",
-      "sk": "Lila kytica v sklenenej váze",
-      "ru": "Букет сирени в стеклянной вазе"
-    },
-    "image": "./artworks/catalog/4559603900.webp",
-    "largeImage": "./artworks/large/4559603900.webp",
-    "width": 782,
-    "height": 1100,
-    "collection": "still-life",
-    "listingId": "4559603900"
   },
   {
     "id": "work-4560774490",
@@ -3693,10 +3525,10 @@ export const heroArtworkIds = [
   "4460794042",
   "1906291385",
   "4478209231",
-  "4556973487",
+  "4334335308",
   "4317545987",
   "4485036597",
-  "1839050545",
+  "4341826793",
   "4462028966",
   "4497909907",
   "4573554255",
