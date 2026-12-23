@@ -41,7 +41,7 @@ export const translations = {
       statement:
         'A face, a place, a small moment. Each painting starts with something worth noticing.',
       label: 'Etsy shop statistics',
-      works: 'works on Etsy',
+      works: 'original paintings',
       sales: 'Etsy sales',
       rating: 'Etsy rating · 53 reviews',
     },
@@ -204,7 +204,7 @@ export const translations = {
       statement:
         'Tvár, miesto, malý okamih. Každý obraz začína niečím, čo stojí za povšimnutie.',
       label: 'Štatistika obchodu na Etsy',
-      works: 'obrazov na Etsy',
+      works: 'originálne maľby',
       sales: 'predajov na Etsy',
       rating: 'hodnotenie Etsy · 53 recenzií',
     },
@@ -367,7 +367,7 @@ export const translations = {
       statement:
         'Лицо, место, небольшой момент. Каждая картина начинается с того, что хочется заметить.',
       label: 'Статистика магазина на Etsy',
-      works: 'работ на Etsy',
+      works: 'оригинальные картины',
       sales: 'продаж на Etsy',
       rating: 'рейтинг Etsy · 53 отзыва',
     },

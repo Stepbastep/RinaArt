@@ -800,7 +800,7 @@ export default function Home() {
           <p className="intro-statement">{t.intro.statement}</p>
           <div className="intro-stats" aria-label={t.intro.label}>
             <p>
-              <strong>{etsyStats.listings}</strong>
+              <strong>Etsy</strong>
               <span>{t.intro.works}</span>
             </p>
             <p>
